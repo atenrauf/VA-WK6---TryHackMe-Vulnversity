@@ -1,1 +1,6 @@
-
+1. Attacker and Lab Machines are deployed via AttackBox
+2. Use nmap -sV 10.48.167.21 to scan the box 
+3. Enter gobuster dir -u http://10.48.167.21:3333 -w /usr/share/wordlists/dirbuster/directory-list-1.0.txt to locate hidden directory
+4. Make wordlist "phpext.txt" with following extensions
+5. Open BurpSuite 
+6. 
